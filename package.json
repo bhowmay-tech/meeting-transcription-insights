@@ -1,0 +1,17 @@
+{
+  "name": "meeting-transcription-insights",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Speaker-turn diarization parser, extractive summary, action-item owner detector, and participation stats.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/meeting-transcription-insights.git"
+  }
+}

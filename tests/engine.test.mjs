@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { analyzeTranscript, SAMPLE_TRANSCRIPT } from '../src/engine.mjs';
+test('extracts action items and decisions', () => { const r = analyzeTranscript(SAMPLE_TRANSCRIPT); assert.ok(r.actions.length >= 2); assert.ok(r.decisions.length >= 1); });
